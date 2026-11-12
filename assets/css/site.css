@@ -103,6 +103,16 @@ html.dark .logo-back-dark { display: block; }
   transition: background-color 300ms ease;
   view-transition-name: site-nav;
 }
+/* Pages with the phone menu draw the blurred bar on a layer behind the nav instead of on the nav itself.
+   A blur on the nav makes phone browsers clip anything that hangs below it, which hid the open menu. */
+.nav.has-menu { background: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.nav.has-menu::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: var(--nav); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
+  transition: background-color 300ms ease;
+}
+/* Desktop keeps the nav in a row, so the menu button only exists on phones */
+.nav-burger { display: none; }
 .nav-in { height: var(--nav-h); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 16px; font-weight: 700; }
 .brand span { position: relative; top: 2px; }
@@ -182,8 +192,71 @@ html.dark .theme-toggle .icon-moon { opacity: 0; transform: rotate(70deg) scale(
   .theme-toggle { margin-right: -8px; }
 }
 
+
+/* Phone menu, on pages whose nav has the .has-menu class (see site.js).
+   The drawer and the dimmed backdrop are fixed to the screen rather than hung off the nav, so nothing
+   around the nav can clip them, and the parked drawer can't widen the page. */
+@media (max-width: 720px) {
+  .has-menu .brand span { display: inline; }
+  .nav-burger {
+    position: relative; display: block; flex: none; width: 44px; height: 44px; margin-right: -10px; padding: 0;
+    border: 0; background: transparent; color: var(--ink); cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .nav-burger span {
+    position: absolute; left: 12px; top: 21px; width: 20px; height: 1.5px; border-radius: 1px; background: currentColor;
+    transition: transform 240ms var(--ease), opacity 120ms ease;
+  }
+  .nav-burger span:nth-child(1) { transform: translateY(-6px); }
+  .nav-burger span:nth-child(3) { transform: translateY(6px); }
+  .nav.is-open .nav-burger span:nth-child(1) { transform: rotate(45deg); }
+  .nav.is-open .nav-burger span:nth-child(2) { opacity: 0; }
+  .nav.is-open .nav-burger span:nth-child(3) { transform: rotate(-45deg); }
+
+  .has-menu .nav-right {
+    position: fixed; z-index: 2; top: var(--nav-h); right: 0; bottom: 0;
+    flex-direction: column; align-items: stretch; width: min(300px, 82vw);
+    padding: 12px 0 calc(12px + env(safe-area-inset-bottom));
+    overflow-y: auto; overscroll-behavior: contain;
+    background: var(--ground); border-left: 1px solid var(--line);
+    transform: translateX(100%); visibility: hidden;
+    transition: transform 240ms var(--ease), visibility 0s linear 240ms, background-color 300ms ease;
+  }
+  .nav.is-open .nav-right { transform: none; visibility: visible; transition: transform 320ms var(--ease), background-color 300ms ease; }
+  .has-menu::after {
+    content: ""; position: fixed; z-index: 1; top: var(--nav-h); left: 0; right: 0; bottom: 0;
+    background: var(--scrim); opacity: 0; visibility: hidden; transition: opacity 240ms ease, visibility 0s linear 240ms;
+  }
+  .nav.is-open::after { opacity: 1; visibility: visible; transition: opacity 240ms ease; }
+  html.nav-locked { overflow: hidden; }
+
+  .has-menu .nav-links { flex-direction: column; }
+  .has-menu .nav-links a {
+    min-height: 52px; padding: 0 24px; font-size: 20px; color: var(--ink);
+    opacity: 0; transform: translateX(12px); transition: opacity 200ms ease, transform 320ms var(--ease), color 160ms ease;
+  }
+  .nav.is-open .nav-links a { opacity: 1; transform: none; transition-delay: calc(40ms + var(--i, 0) * 35ms); }
+  .has-menu .nav-links a:nth-child(2) { --i: 1; }
+  .has-menu .nav-links a:nth-child(3) { --i: 2; }
+  .has-menu .nav-links a:nth-child(4) { --i: 3; }
+
+  /* In the drawer the theme switch gets a full row and a visible label. It sits right under the links,
+     because the bottom of the drawer can end up behind a phone browser's toolbar. */
+  .has-menu .theme-toggle {
+    flex: none; justify-content: flex-start; width: auto; height: 52px; margin: 0; padding: 0 24px 0 58px;
+    border-radius: 0; color: var(--ink); font-family: var(--font-text); font-size: 17px;
+  }
+  .has-menu .theme-toggle svg { left: 24px; }
+  .has-menu .theme-toggle::after { content: "Dark mode"; }
+  html.dark .has-menu .theme-toggle::after { content: "Light mode"; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; }
   .theme-toggle svg, .logo-back { transform: none !important; transition: none !important; }
+  .has-menu .nav-right, .has-menu .nav-links a { transform: none !important; }
+  .has-menu .nav-right { opacity: 0; transition: opacity 200ms ease, visibility 0s linear 200ms; }
+  .nav.is-open .nav-right { opacity: 1; transition: opacity 200ms ease; }
+  .nav-burger span { transition: opacity 120ms ease; }
 }

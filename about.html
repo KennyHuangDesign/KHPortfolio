@@ -50,14 +50,18 @@
 <body class="cs about-page" style="--accent: var(--ink); --on-accent: var(--ground); --hl-a: #d6361f; --hl-b: #f06a45">
   <a class="skip" href="#now">Skip to content</a>
 
-  <header class="nav">
+  <header class="nav has-menu">
     <div class="wrap nav-in">
       <a class="brand" href="index.html" aria-label="Back to the homepage">
         <img class="logo-back logo-back-light" src="assets/img/logo/khlogobacklight.svg" width="28" height="28" alt="">
         <img class="logo-back logo-back-dark" src="assets/img/logo/khlogobackdark.svg" width="28" height="28" alt="">
         <span>KENNY HUANG DESIGN</span>
       </a>
-      <div class="nav-right">
+      <!-- Phones: everything in .nav-right folds into a drawer behind this button (see site.css and site.js) -->
+      <button class="nav-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-right" id="nav-menu">
         <nav class="nav-links" aria-label="Main">
           <a href="index.html#projects">Projects</a>
           <a href="index.html#about">About me</a>

@@ -1,5 +1,5 @@
 /* Kenny Huang portfolio: homepage behaviour (theme and reveal live in site.js)
-   In order: video thumbnails, the phone menu, the Experience rows' jump to the Resume link, the portrait card,
+   In order: video thumbnails, the Experience rows' jump to the Resume link, the portrait card,
    and the design process wheel.
 
    Video thumbnails: give a .tile-media element data-video="assets/video/name.mp4" and the loop
@@ -37,39 +37,6 @@
     m.insertBefore(video, still ? still.nextSibling : m.firstChild);
     player.observe(m);
   }
-})();
-
-/* Phone menu: the drawer stays open until a link, the backdrop, Escape, or the button closes it */
-(() => {
-  const nav = document.querySelector('.nav');
-  const burger = nav && nav.querySelector('.nav-burger');
-  if (!burger) return;
-  const menu = document.getElementById(burger.getAttribute('aria-controls'));
-  const phone = window.matchMedia('(max-width: 720px)');
-
-  const setOpen = (open) => {
-    nav.classList.toggle('is-open', open);
-    document.documentElement.classList.toggle('nav-locked', open);
-    burger.setAttribute('aria-expanded', String(open));
-    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
-  };
-  const isOpen = () => nav.classList.contains('is-open');
-
-  burger.addEventListener('click', () => setOpen(!isOpen()));
-  menu.addEventListener('click', (event) => { if (event.target.closest('a')) setOpen(false); });
-  document.addEventListener('click', (event) => {
-    if (isOpen() && !menu.contains(event.target) && !burger.contains(event.target)) setOpen(false);
-  });
-  document.addEventListener('keydown', (event) => {
-    if (event.key === 'Escape' && isOpen()) { setOpen(false); burger.focus(); }
-  });
-  // Tabbing out of the drawer closes it, so the keyboard never ends up behind the backdrop
-  menu.addEventListener('focusout', (event) => {
-    const next = event.relatedTarget;
-    if (isOpen() && next && !menu.contains(next) && next !== burger) setOpen(false);
-  });
-  const closeOnWiden = (event) => { if (!event.matches) setOpen(false); };
-  if (phone.addEventListener) phone.addEventListener('change', closeOnWiden);
 })();
 
 /* Experience rows scroll to the Resume link, then flash it once the scroll has landed */

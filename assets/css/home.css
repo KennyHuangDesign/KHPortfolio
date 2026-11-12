@@ -357,67 +357,7 @@ html.dark .step-num { color: var(--num-dark); }
   .exp-row svg { grid-column: 3; grid-row: 1 / span 2; }
 }
 
-/* Desktop keeps the nav in a row, so the menu button only exists on phones */
-.nav-burger { display: none; }
-
 @media (max-width: 720px) {
-  /* Nav: the name stays beside the logo, everything else lives in a drawer that slides out from the right.
-     overflow-x: clip keeps the parked drawer from widening the page, and unlike hidden it leaves sticky working. */
-  .nav { overflow-x: clip; }
-  .brand span { display: inline; }
-  .nav-burger {
-    position: relative; display: block; flex: none; width: 44px; height: 44px; margin-right: -10px; padding: 0;
-    border: 0; background: transparent; color: var(--ink); cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-  }
-  .nav-burger span {
-    position: absolute; left: 12px; top: 21px; width: 20px; height: 1.5px; border-radius: 1px; background: currentColor;
-    transition: transform 240ms var(--ease), opacity 120ms ease;
-  }
-  .nav-burger span:nth-child(1) { transform: translateY(-6px); }
-  .nav-burger span:nth-child(3) { transform: translateY(6px); }
-  .nav.is-open .nav-burger span:nth-child(1) { transform: rotate(45deg); }
-  .nav.is-open .nav-burger span:nth-child(2) { opacity: 0; }
-  .nav.is-open .nav-burger span:nth-child(3) { transform: rotate(-45deg); }
-
-  .nav-right {
-    position: absolute; z-index: 1; top: 100%; right: 0;
-    flex-direction: column; align-items: stretch; width: min(300px, 82vw);
-    height: calc(100vh - var(--nav-h)); height: calc(100dvh - var(--nav-h));
-    padding: 12px 0 calc(12px + env(safe-area-inset-bottom));
-    overflow-y: auto; overscroll-behavior: contain;
-    background: var(--ground); border-left: 1px solid var(--line);
-    transform: translateX(100%); visibility: hidden;
-    transition: transform 240ms var(--ease), visibility 0s linear 240ms, background-color 300ms ease;
-  }
-  .nav.is-open .nav-right { transform: none; visibility: visible; transition: transform 320ms var(--ease), background-color 300ms ease; }
-  .nav::after {
-    content: ""; position: absolute; top: 100%; left: 0; right: 0; height: 100vh; height: 100dvh;
-    background: var(--scrim); opacity: 0; pointer-events: none; transition: opacity 240ms ease;
-  }
-  .nav.is-open::after { opacity: 1; pointer-events: auto; }
-  html.nav-locked { overflow: hidden; }
-
-  .nav-links { flex-direction: column; }
-  .nav-links a {
-    min-height: 52px; padding: 0 24px; font-size: 20px; color: var(--ink);
-    opacity: 0; transform: translateX(12px); transition: opacity 200ms ease, transform 320ms var(--ease), color 160ms ease;
-  }
-  .nav.is-open .nav-links a { opacity: 1; transform: none; transition-delay: calc(40ms + var(--i, 0) * 35ms); }
-  .nav-links a:nth-child(2) { --i: 1; }
-  .nav-links a:nth-child(3) { --i: 2; }
-  .nav-links a:nth-child(4) { --i: 3; }
-
-  /* In the drawer the theme switch gets a full row and a visible label. It sits right under the links,
-     because the bottom of the drawer can end up behind a phone browser's toolbar. */
-  .theme-toggle {
-    flex: none; justify-content: flex-start; width: auto; height: 52px; margin: 0; padding: 0 24px 0 58px;
-    border-radius: 0; color: var(--ink); font-family: var(--font-text); font-size: 17px;
-  }
-  .theme-toggle svg { left: 24px; }
-  .theme-toggle::after { content: "Dark mode"; }
-  html.dark .theme-toggle::after { content: "Light mode"; }
-
   .projects { gap: 40px; padding-top: 24px; padding-bottom: var(--section-space); }
   .tile-media { aspect-ratio: 4 / 3; }
   .about, .contact { padding: var(--section-space) 0; }
@@ -443,8 +383,4 @@ html.dark .step-num { color: var(--num-dark); }
   .swap > [data-swap] { transition: opacity 200ms ease, visibility 0s linear 200ms; }
   .swap > [data-swap].is-active { transition: opacity 200ms ease; }
   .step, .step-desc { transition: opacity 200ms ease; }
-  .nav-right, .nav-links a { transform: none !important; }
-  .nav-right { opacity: 0; transition: opacity 200ms ease, visibility 0s linear 200ms; }
-  .nav.is-open .nav-right { opacity: 1; transition: opacity 200ms ease; }
-  .nav-burger span { transition: opacity 120ms ease; }
 }
