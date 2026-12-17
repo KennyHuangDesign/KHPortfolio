@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>City of Toronto Bike Ring, Kenny Huang</title>
+  <meta name="description" content="A steel bike ring for Parkdale, Toronto, designed by Kenny Huang: renders, technical drawings and a 1:1 plywood model.">
+  <meta name="theme-color" content="#d9d9d8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151515" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://kennyhuangdesign.github.io/KHPortfolio/work-bike-ring.html">
+
+  <!-- Share preview (LinkedIn, iMessage, Slack) -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="City of Toronto Bike Ring, Kenny Huang">
+  <meta property="og:description" content="A steel bike ring for Parkdale, Toronto, designed by Kenny Huang: renders, technical drawings and a 1:1 plywood model.">
+  <meta property="og:url" content="https://kennyhuangdesign.github.io/KHPortfolio/work-bike-ring.html">
+  <meta property="og:image" content="https://kennyhuangdesign.github.io/KHPortfolio/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- Apply the saved or system theme before the page paints, and skip the hero entrance
+       when the page opens through a page transition -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var dark = saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.classList.toggle('dark', dark);
+      } catch (e) {}
+      window.addEventListener('pagereveal', function (e) {
+        if (e.viewTransition) document.documentElement.classList.add('vt-in');
+      });
+    })();
+  </script>
+  <link rel="expect" href="#hero" blocking="render">
+
+  <link rel="preload" href="assets/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/project.css">
+  <link rel="stylesheet" href="assets/css/works.css">
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/project.js" defer></script>
+  <script src="assets/js/works.js" defer></script>
+</head>
+<body class="cs work-page">
+  <a class="skip" href="#content">Skip to the work</a>
+
+  <header class="nav has-menu">
+    <div class="wrap nav-in">
+      <a class="brand" href="works.html" aria-label="Back to Additional Works &amp; Practice">
+        <img class="logo-back logo-back-light" src="assets/img/logo/khlogobacklight.svg" width="28" height="28" alt="">
+        <img class="logo-back logo-back-dark" src="assets/img/logo/khlogobackdark.svg" width="28" height="28" alt="">
+        <span>KENNY HUANG DESIGN</span>
+      </a>
+      <!-- Phones: everything in .nav-right folds into a drawer behind this button (see site.css and site.js) -->
+      <button class="nav-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-right" id="nav-menu">
+        <nav class="nav-links" aria-label="Main">
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#about">About me</a>
+          <a href="index.html#contact">Contact</a>
+          <a href="about.html" aria-current="true">More</a>
+        </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap cs-top">
+      <figure class="cs-hero" id="hero" style="view-transition-name: work-bike-ring">
+        <img src="assets/img/works/covers/bike-ring-1440.webp" srcset="assets/img/works/covers/bike-ring-960.webp 960w, assets/img/works/covers/bike-ring-1440.webp 1440w" sizes="(max-width: 720px) calc(100vw - 32px), min(1504px, calc(100vw - 96px))"
+             width="1920" height="960" fetchpriority="high"
+             alt="The rust-finished steel bike ring standing upright">
+      </figure>
+
+      <header class="cs-head">
+        <p class="cs-kicker">Personal Design Works | 2022</p>
+        <h1 class="cs-title">City of Toronto Bike Ring</h1>
+      </header>
+    </div>
+
+    <div class="wrap" id="content">
+      <section class="work-hmw" aria-labelledby="problem-title" data-reveal="rise">
+        <h2 class="work-hmw-label" id="problem-title">PROBLEM STATEMENT</h2>
+        <p class="work-hmw-text">How might we design a bike ring that is safe, aesthetically pleasing, and in adherence to Parkdale, Toronto’s construction regulations?</p>
+      </section>
+
+      <div class="cs-sec work-plain">
+        <div class="figs">
+        <div class="door" data-door style="--r: 16 / 9">
+          <div class="fig-row door-stage">
+            <figure class="fig">
+              <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/render-angle-1920.webp">
+                <span class="sr">Enlarge: </span>
+                <img src="assets/img/works/bike-ring/render-angle-960.webp"
+                 srcset="assets/img/works/bike-ring/render-angle-960.webp 960w, assets/img/works/bike-ring/render-angle-1920.webp 1105w"
+                 sizes="(max-width: 720px) 80vw, 900px"
+                 width="1105" height="640" loading="lazy" decoding="async"
+                 alt="Close render of the bike ring from above at an angle">
+                <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+              </button>
+            </figure>
+            <figure class="fig">
+              <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/render-front-928.webp">
+                <span class="sr">Enlarge: </span>
+                <img src="assets/img/works/bike-ring/render-front-928.webp"
+                 width="928" height="544" loading="lazy" decoding="async"
+                 alt="Front render of the bike ring and its maze-like square frame">
+                <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+              </button>
+            </figure>
+            <figure class="fig">
+              <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/render-dark-1920.webp">
+                <span class="sr">Enlarge: </span>
+                <img src="assets/img/works/bike-ring/render-dark-960.webp"
+                 srcset="assets/img/works/bike-ring/render-dark-960.webp 960w, assets/img/works/bike-ring/render-dark-1920.webp 1196w"
+                 sizes="(max-width: 720px) 80vw, 900px"
+                 width="1196" height="673" loading="lazy" decoding="async"
+                 alt="Dark grey render of the bike ring lying flat, seen in perspective">
+                <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+              </button>
+            </figure>
+            <figure class="fig">
+              <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/render-dark-low-1920.webp">
+                <span class="sr">Enlarge: </span>
+                <img src="assets/img/works/bike-ring/render-dark-low-960.webp"
+                 srcset="assets/img/works/bike-ring/render-dark-low-960.webp 960w, assets/img/works/bike-ring/render-dark-low-1920.webp 1113w"
+                 sizes="(max-width: 720px) 80vw, 900px"
+                 width="1113" height="569" loading="lazy" decoding="async"
+                 alt="Low-angle dark grey render of the bike ring">
+                <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+              </button>
+            </figure>
+          </div>
+          <button class="door-arrow is-prev" type="button" data-door-prev aria-label="Previous render" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button class="door-arrow is-next" type="button" data-door-next aria-label="Next render" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+        </div>
+        <div class="fig-row" style="--cols: 3">
+          <figure class="fig" style="--r: 1.188">
+            <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/detail-top-760.webp" data-reveal="wipe">
+              <span class="sr">Enlarge: </span>
+              <img src="assets/img/works/bike-ring/detail-top-760.webp"
+                 width="760" height="640" loading="lazy" decoding="async"
+                 alt="Top-down render of the ring and its pattern of rounded loops">
+              <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+            </button>
+          </figure>
+          <figure class="fig" style="--r: 1.188">
+            <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/detail-angle-760.webp" data-reveal="wipe">
+              <span class="sr">Enlarge: </span>
+              <img src="assets/img/works/bike-ring/detail-angle-760.webp"
+                 width="760" height="640" loading="lazy" decoding="async"
+                 alt="Angled render of the rust-finished ring">
+              <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+            </button>
+          </figure>
+          <figure class="fig" style="--r: 1.188">
+            <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/detail-close-760.webp" data-reveal="wipe">
+              <span class="sr">Enlarge: </span>
+              <img src="assets/img/works/bike-ring/detail-close-760.webp"
+                 width="760" height="640" loading="lazy" decoding="async"
+                 alt="Close-up render of one corner of the ring">
+              <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+            </button>
+          </figure>
+        </div>
+        <div class="fig-row" style="--cols: 2">
+          <figure class="fig" style="--r: 1.5">
+            <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/site-plaza-1920.webp" data-reveal="wipe">
+              <span class="sr">Enlarge: </span>
+              <img src="assets/img/works/bike-ring/site-plaza-960.webp"
+                 srcset="assets/img/works/bike-ring/site-plaza-960.webp 960w, assets/img/works/bike-ring/site-plaza-1920.webp 1140w"
+                 sizes="(max-width: 720px) calc(100vw - 32px), 752px"
+                 width="1140" height="760" loading="lazy" decoding="async"
+                 alt="Photo of the bike ring edited into a Parkdale plaza, with people walking past">
+              <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+            </button>
+          </figure>
+          <figure class="fig" style="--r: 1.5">
+            <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/site-street-1920.webp" data-reveal="wipe">
+              <span class="sr">Enlarge: </span>
+              <img src="assets/img/works/bike-ring/site-street-960.webp"
+                 srcset="assets/img/works/bike-ring/site-street-960.webp 960w, assets/img/works/bike-ring/site-street-1920.webp 1140w"
+                 sizes="(max-width: 720px) calc(100vw - 32px), 752px"
+                 width="1140" height="760" loading="lazy" decoding="async"
+                 alt="Photo of the bike ring edited into a Parkdale sidewalk beside a young tree">
+              <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+            </button>
+          </figure>
+        </div>
+        </div>
+      </div>
+
+      <section class="cs-sec" id="steel-square" aria-labelledby="steel-square-title">
+        <div class="work-sec-head" data-reveal="rise">
+          <h2 class="cs-sec-title" id="steel-square-title">A steel square for all bike security purposes</h2>
+        </div>
+        <div class="figs">
+        <div class="fig-row" style="--row: 1fr 0.667fr">
+          <figure class="fig" style="--r: 1">
+            <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/model-front-1920.webp" data-reveal="wipe">
+              <span class="sr">Enlarge: </span>
+              <img src="assets/img/works/bike-ring/model-front-960.webp"
+                 srcset="assets/img/works/bike-ring/model-front-960.webp 960w, assets/img/works/bike-ring/model-front-1920.webp 1520w"
+                 sizes="(max-width: 720px) calc(100vw - 32px), 752px"
+                 width="1520" height="1520" loading="lazy" decoding="async"
+                 alt="Photo of the 1:1 Baltic birch plywood model standing on a metal base">
+              <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+            </button>
+          </figure>
+          <figure class="fig" style="--r: 0.667">
+            <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/model-side-1920.webp" data-reveal="wipe">
+              <span class="sr">Enlarge: </span>
+              <img src="assets/img/works/bike-ring/model-side-960.webp"
+                 srcset="assets/img/works/bike-ring/model-side-960.webp 960w, assets/img/works/bike-ring/model-side-1920.webp 1280w"
+                 sizes="(max-width: 720px) calc(100vw - 32px), 752px"
+                 width="1520" height="2280" loading="lazy" decoding="async"
+                 alt="Side photo of the plywood model leaning against a wall">
+              <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+            </button>
+          </figure>
+        </div>
+        <div class="fig-row" style="--cols: 2">
+          <figure class="fig" style="--r: 1.5">
+            <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/drawing-views-1920.webp" data-reveal="wipe">
+              <span class="sr">Enlarge: </span>
+              <img src="assets/img/works/bike-ring/drawing-views-960.webp"
+                 srcset="assets/img/works/bike-ring/drawing-views-960.webp 960w, assets/img/works/bike-ring/drawing-views-1920.webp 1140w"
+                 sizes="(max-width: 720px) calc(100vw - 32px), 752px"
+                 width="1140" height="760" loading="lazy" decoding="async"
+                 alt="Orthographic drawing of the bike ring: top, left, front, right, rear and bottom views with dimensions">
+              <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+            </button>
+          </figure>
+          <figure class="fig" style="--r: 1.5">
+            <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/drawing-technical-1920.webp" data-reveal="wipe">
+              <span class="sr">Enlarge: </span>
+              <img src="assets/img/works/bike-ring/drawing-technical-960.webp"
+                 srcset="assets/img/works/bike-ring/drawing-technical-960.webp 960w, assets/img/works/bike-ring/drawing-technical-1920.webp 1140w"
+                 sizes="(max-width: 720px) calc(100vw - 32px), 752px"
+                 width="1140" height="760" loading="lazy" decoding="async"
+                 alt="Technical drawing of a bike locked to the ring, with its support poles set into concrete">
+              <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+            </button>
+          </figure>
+        </div>
+        </div>
+      </section>
+
+      <section class="cs-sec" id="process" aria-labelledby="process-title">
+        <div class="work-sec-head" data-reveal="rise">
+          <h2 class="cs-sec-title" id="process-title">Additional process photos</h2>
+          <p class="work-note">Prototypes, Processes, Sketches</p>
+        </div>
+        <div class="figs">
+        <div class="door door-contain" data-door style="--r: 4 / 3">
+          <div class="fig-row door-stage">
+            <figure class="fig">
+              <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/process-turn-800.webp">
+                <span class="sr">Enlarge: </span>
+                <img src="assets/img/works/bike-ring/process-turn-800.webp"
+                 width="800" height="502" loading="lazy" decoding="async"
+                 alt="Animation of the digital model turning from upright to flat">
+                <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+              </button>
+            </figure>
+            <figure class="fig">
+              <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/process-cutting-1054.webp">
+                <span class="sr">Enlarge: </span>
+                <img src="assets/img/works/bike-ring/process-cutting-1054.webp"
+                 width="1054" height="836" loading="lazy" decoding="async"
+                 alt="Photo of the plywood ring pieces cut out on a workbench">
+                <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+              </button>
+            </figure>
+            <figure class="fig">
+              <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/process-render-1920.webp">
+                <span class="sr">Enlarge: </span>
+                <img src="assets/img/works/bike-ring/process-render-960.webp"
+                 srcset="assets/img/works/bike-ring/process-render-960.webp 960w, assets/img/works/bike-ring/process-render-1920.webp 1920w"
+                 sizes="(max-width: 720px) 80vw, 900px"
+                 width="2500" height="2073" loading="lazy" decoding="async"
+                 alt="Render of the ring in dark metal on a white background">
+                <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+              </button>
+            </figure>
+            <figure class="fig">
+              <button class="fig-open" type="button" data-full="assets/img/works/bike-ring/process-cad-813.webp">
+                <span class="sr">Enlarge: </span>
+                <img src="assets/img/works/bike-ring/process-cad-813.webp"
+                 width="813" height="783" loading="lazy" decoding="async"
+                 alt="Fusion 360 view of the ring&#x27;s flat profile on the grid">
+                <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+              </button>
+            </figure>
+          </div>
+          <button class="door-arrow is-prev" type="button" data-door-prev aria-label="Previous process photo" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+          <button class="door-arrow is-next" type="button" data-door-next aria-label="Next process photo" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+        </div>
+        <ul class="work-list" data-reveal="rise">
+          <li>1:1 Model created from Baltic Birch plywood</li>
+          <li>Digital Model created in Fusion360</li>
+          <li>Technical Drawings created in Adobe Illustrator</li>
+          <li>BIA Bike Ring photos edited in Adobe Photoshop</li>
+        </ul>
+        </div>
+      </section>
+
+      <p class="works-back"><a href="works.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg><span>All additional works &amp; practice</span></a></p>
+      <nav class="pager" aria-label="More additional works">
+        <a href="work-culture-clash.html">
+          <div class="pager-media" data-reveal="wipe">
+            <img src="assets/img/works/covers/culture-clash-1440.webp" srcset="assets/img/works/covers/culture-clash-960.webp 960w, assets/img/works/covers/culture-clash-1440.webp 1440w" sizes="(max-width: 720px) calc(50vw - 24px), 420px" width="1920" height="960" loading="lazy" decoding="async" alt="">
+          </div>
+          <p class="pager-label"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>Previous work</p>
+          <p class="pager-title">Culture Clash! Party Game</p>
+        </a>
+        <a href="work-illustrator.html">
+          <div class="pager-media" data-reveal="wipe" style="--delay: 80ms">
+            <img src="assets/img/works/covers/illustrator-960.webp" srcset="assets/img/works/covers/illustrator-960.webp 960w" sizes="(max-width: 720px) calc(50vw - 24px), 420px" width="1920" height="960" loading="lazy" decoding="async" alt="">
+          </div>
+          <p class="pager-label">Next work<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></p>
+          <p class="pager-title">Adobe Illustrator Showcase</p>
+        </a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-in">
+        <span>© 2026 Kenny Huang. All Rights Reserved.</span>
+        <img class="logo" src="global_images/khlogoblk.png" width="20" height="20" alt="">
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-size image viewer -->
+  <dialog class="lb" aria-label="Image viewer">
+    <div class="lb-top">
+      <span class="lb-count"></span>
+      <button class="lb-btn" type="button" data-lb-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="lb-stage"><img alt=""></div>
+    <div class="lb-bottom">
+      <button class="lb-btn" type="button" data-lb-prev aria-label="Previous image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <p class="lb-cap"></p>
+      <button class="lb-btn" type="button" data-lb-next aria-label="Next image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>

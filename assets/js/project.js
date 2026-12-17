@@ -328,8 +328,8 @@
 
   // 8. Render carousel. It holds still while the pointer is over it or the keyboard is inside it, so the
   // arrows and the front image stay put to be used. Only the front image opens the lightbox.
-  const door = document.querySelector('[data-door]');
-  if (door) {
+  // Any number of carousels can share a page: each [data-door] runs on its own.
+  document.querySelectorAll('[data-door]').forEach((door) => {
     const stage = door.querySelector('.door-stage');
     const panels = Array.from(stage.querySelectorAll('.fig'));
     // Each panel's place around the ring, counted from the front: the next one waits on the right, the previous
@@ -400,7 +400,7 @@
         syncDoor();
       }, { threshold: 0.3 }).observe(door);
     }
-  }
+  });
 
   // 9. Quote
   const quote = document.querySelector('.cs-quote');

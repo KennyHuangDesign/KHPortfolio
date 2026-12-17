@@ -55,7 +55,7 @@
    Photos stack in the same spot so the crossfade never moves the page. */
 .interests {
   display: grid; grid-template-columns: minmax(0, 560px) minmax(0, 1fr); column-gap: 96px; row-gap: 32px;
-  grid-template-areas: "title ." "stage wheel"; align-items: center;
+  grid-template-areas: "title ." "stage wheel" "works ."; align-items: center;
 }
 .interests-title { grid-area: title; white-space: nowrap; }
 .interest-stage { grid-area: stage; display: grid; width: 100%; }
@@ -98,6 +98,19 @@ html.dark .interest-card { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1),
 .interest[data-slot="-1"] .interest-name { transform: translateY(-30px); }
 .interest[data-slot="1"] .interest-name { transform: translateY(44px); }
 
+/* Button under the interests photo, to the Additional Works & Practice page */
+.works-btn {
+  grid-area: works; justify-self: start; display: inline-flex; align-items: center; gap: 10px;
+  height: 52px; margin-top: -8px; padding: 0 24px 0 26px; border-radius: 26px;
+  box-shadow: inset 0 0 0 1px var(--ink); color: var(--ink); font-size: 17px;
+  transition: background-color 200ms ease, color 200ms ease, transform 200ms var(--ease);
+}
+.works-btn svg { width: 18px; height: 18px; flex: none; transition: transform 200ms var(--ease); }
+.works-btn:focus-visible { background: var(--ink); color: var(--ground); }
+
+/* The company choice sits above the page title, so the title gets more room above it */
+.about-page .visit-sec + section .cs-head { padding-top: 72px; }
+
 /* Closing call to contact */
 .about-cta {
   display: flex; flex-direction: column; align-items: center; gap: 28px;
@@ -116,7 +129,7 @@ html.dark .interest-card { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1),
 .about-cta-btn svg { width: 18px; height: 18px; flex: none; transition: transform 200ms var(--ease); }
 
 @supports (animation-timeline: view()) {
-  .now-card, .now-facts, .philosophy p, .interests-title, .interest-wheel { animation: rise var(--ease) both; animation-timeline: view(); animation-range: entry 10% entry 90%; }
+  .now-card, .now-facts, .philosophy p, .interests-title, .interest-wheel, .works-btn { animation: rise var(--ease) both; animation-timeline: view(); animation-range: entry 10% entry 90%; }
   .about-cta > * { animation: rise var(--ease) both; animation-timeline: view(); animation-range: entry 0% entry 80%; }
 }
 
@@ -125,6 +138,8 @@ html.dark .interest-card { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1),
   .now-card:hover .now-box::before { opacity: 1; }
   .now-card:hover .now-arrow { opacity: 1; transform: none; }
   .about-cta-btn:hover { transform: translateY(-2px); }
+  .works-btn:hover { background: var(--ink); color: var(--ground); }
+  .works-btn:hover svg { transform: translateX(3px); }
   .about-cta-btn:hover svg { transform: translateX(3px); }
 }
 
@@ -138,7 +153,7 @@ html.dark .interest-card { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1),
 
 /* Too narrow for the wheel to sit beside the photo */
 @media (max-width: 1080px) {
-  .interests { grid-template-columns: minmax(0, 560px); grid-template-areas: "title" "stage" "wheel"; }
+  .interests { grid-template-columns: minmax(0, 560px); grid-template-areas: "title" "stage" "wheel" "works"; }
 }
 
 @media (max-width: 720px) {
@@ -156,6 +171,8 @@ html.dark .interest-card { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1),
   .interest-name { font-size: 24px; }
   .interest-desc { font-size: 16px; line-height: 1.4; }
   .about-cta { padding: 64px 0; }
+  .about-page .visit-sec + section .cs-head { padding-top: 48px; }
+  .works-btn { margin-top: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
