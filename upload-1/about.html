@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>More about me, Kenny Huang</title>
+  <meta name="description" content="More about Kenny Huang, product designer: what I&#39;m working on at cnpt, my design philosophy and my personal interests.">
+  <meta name="theme-color" content="#d9d9d8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151515" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://kennyhuangdesign.github.io/KHPortfolio/about.html">
+
+  <!-- Share preview (LinkedIn, iMessage, Slack) -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="More about me, Kenny Huang">
+  <meta property="og:description" content="What I&#39;m working on, my design philosophy and my personal interests.">
+  <meta property="og:url" content="https://kennyhuangdesign.github.io/KHPortfolio/about.html">
+  <meta property="og:image" content="https://kennyhuangdesign.github.io/KHPortfolio/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+  <!-- Apply the saved or system theme before the page paints, and skip the hero entrance
+       when the page opens through a page transition from the homepage -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var dark = saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.classList.toggle('dark', dark);
+      } catch (e) {}
+      window.addEventListener('pagereveal', function (e) {
+        if (e.viewTransition) document.documentElement.classList.add('vt-in');
+      });
+    })();
+  </script>
+  <link rel="expect" href="#hero" blocking="render">
+
+  <link rel="preload" href="assets/fonts/geist-var.woff2" as="font" type="font/woff2" crossorigin>
+
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/project.css">
+  <link rel="stylesheet" href="assets/css/about.css">
+  <link rel="stylesheet" href="assets/css/visit.css">
+  <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/project.js" defer></script>
+  <script src="assets/js/visit.js" defer></script>
+</head>
+<body class="cs about-page" style="--accent: var(--ink); --on-accent: var(--ground); --hl-a: #d6361f; --hl-b: #f06a45">
+  <a class="skip" href="#now">Skip to content</a>
+
+  <header class="nav has-menu">
+    <div class="wrap nav-in">
+      <a class="brand" href="index.html" aria-label="Back to the homepage">
+        <img class="logo-back logo-back-light" src="assets/img/logo/khlogobacklight.svg" width="28" height="28" alt="">
+        <img class="logo-back logo-back-dark" src="assets/img/logo/khlogobackdark.svg" width="28" height="28" alt="">
+        <span>KENNY HUANG DESIGN</span>
+      </a>
+      <!-- Phones: everything in .nav-right folds into a drawer behind this button (see site.css and site.js) -->
+      <button class="nav-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-right" id="nav-menu">
+        <nav class="nav-links" aria-label="Main">
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#about">About me</a>
+          <a href="index.html#contact">Contact</a>
+          <a href="about.html" aria-current="page">More</a>
+        </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false">
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap cs-top">
+      <!-- Visiting from a company? The same choice as the homepage popup, so it can be changed any time.
+           visit.js saves it, and the homepage shows a "Tailored to" section to match. -->
+      <section class="visit-sec" id="visiting" aria-labelledby="visiting-title">
+        <div class="visit-panel" data-visit-picker>
+          <div>
+            <h2 class="visit-title" id="visiting-title">Are you visiting from one of these companies?</h2>
+            <p class="visit-sub">Pick one and the homepage will lead with the three projects most relevant to your team.</p>
+          </div>
+          <div>
+    <div class="co-grid">
+              <button class="co" type="button" data-visit="bmo" aria-label="BMO"><svg class="co-logo" viewBox="0 0 144 50" aria-hidden="true"><path class="lg" style="--c:#0079c1;--cd:#ffffff" d="M15.2986 19.4444C15.2986 22.0555 14.1042 23.5 10.9583 23.5H8.27083V15.5208C8.61111 15.4861 9.75 15.4653 10.0903 15.4653H11.0069C14.2153 15.4653 15.2986 16.8264 15.2986 19.4444ZM21.6875 29.8611C21.6875 25.743 18.3264 24.25 14.25 24.1597V24.0069C17.7222 23.7222 20.5625 22.2708 20.5625 18.7708C20.5625 14.875 17.3403 14.1458 13.7361 14.1458C9.40277 14.1458 4.31944 14.2639 0 14.1458V15.4861C0.909722 15.4236 3.13194 15.5486 3.13194 16.6944V33.2778C3.13194 34.3889 0.854166 34.5417 0 34.5417V35.8472C4.16667 35.7361 9.13194 35.8472 13.3333 35.8472C17.75 35.8472 21.6875 34.3542 21.6875 29.8611ZM16.1319 29.4375C16.1319 32.8472 14.9444 34.4653 10.8194 34.4653H8.25V24.9097H10.9861C14.7569 24.9097 16.1528 26.1805 16.1528 29.4097L16.1319 29.4375Z"/><path class="lg" style="--c:#0079c1;--cd:#ffffff" d="M49.6389 35.8125C47.6944 35.8125 45.7569 35.8125 43.8194 35.8472V34.5139C44.7014 34.5139 47.1458 34.4653 47.1458 33.2778V17.875H47.0764L38.3125 36.1111H37.2569L28.7083 17.8403H28.6458V33.2778C28.6458 34.493 31.0694 34.5139 31.9861 34.5139L32.0278 35.8472C29.6041 35.7708 26.2986 35.7153 23.9167 35.8472V34.5139C24.8403 34.5139 26.9236 34.4375 26.9236 33.2778V16.6667C26.9236 15.5347 24.7708 15.4375 23.9167 15.4375V14.0972C26.6944 14.2153 29.6389 14.2153 32.3958 14.0972L39.7014 29.5069L47.1805 14.1528C49.8333 14.2708 52.8333 14.2361 55.5139 14.1181V15.4583C54.6319 15.4583 52.3194 15.5208 52.3194 16.6875V33.2778C52.3194 34.4653 54.6041 34.5139 55.5139 34.5139V35.8472C53.5486 35.7917 51.5764 35.8125 49.6389 35.8125Z"/><path class="lg" style="--c:#0079c1;--cd:#ffffff" d="M75.9166 24.9583C75.9166 29.125 75.5069 34.8819 69.3541 34.8819C63.2014 34.8819 62.7569 29.0972 62.7569 24.9583C62.7569 20.8194 63.2014 15.0764 69.3541 15.0764C75.5069 15.0764 75.9166 20.8333 75.9166 24.9583ZM81.6666 24.9583C81.6666 17.7708 77.2778 13.7361 69.3541 13.7361C61.4305 13.7361 57 17.7361 57 24.9583C57 32.1805 61.3958 36.2083 69.3541 36.2083C77.3125 36.2083 81.6666 32.1875 81.6666 24.9583Z"/><path class="lg" style="--c:#ed1c24" d="M118.465 0C113.521 0 108.687 1.46622 104.576 4.21326C100.465 6.96029 97.2604 10.8648 95.3683 15.4329C93.4761 20.0011 92.981 25.0277 93.9456 29.8773C94.9102 34.7268 97.2913 39.1813 100.788 42.6777C104.284 46.174 108.738 48.555 113.588 49.5196C118.438 50.4842 123.464 49.9892 128.032 48.097C132.6 46.2048 136.505 43.0005 139.252 38.8892C141.999 34.778 143.465 29.9445 143.465 25C143.465 18.3696 140.831 12.0107 136.143 7.32233C131.454 2.63392 125.096 0 118.465 0Z"/><path class="lk" d="M117.701 17.3611L113.361 11.7014C113.271 11.5825 113.154 11.4861 113.021 11.4198C112.887 11.3535 112.74 11.3192 112.59 11.3194C112.445 11.3186 112.302 11.3514 112.172 11.4153C112.042 11.4792 111.928 11.5723 111.84 11.6875L106.674 18.1944V28.4028L111.826 21.8125C111.92 21.6937 112.039 21.5976 112.175 21.5314C112.311 21.4652 112.46 21.4308 112.611 21.4306C112.764 21.43 112.915 21.4648 113.052 21.5323C113.19 21.5997 113.31 21.698 113.403 21.8194L117.764 27.5208C117.846 27.6278 117.951 27.7156 118.071 27.7779C118.191 27.8403 118.323 27.8758 118.458 27.8819C118.594 27.8772 118.726 27.8424 118.846 27.7799C118.966 27.7174 119.071 27.6289 119.153 27.5208L123.514 21.8194C123.608 21.6992 123.728 21.6017 123.865 21.5344C124.002 21.4671 124.153 21.4316 124.306 21.4306C124.457 21.4292 124.607 21.463 124.743 21.5293C124.879 21.5955 124.998 21.6925 125.09 21.8125L130.229 28.3958V18.1875L125.062 11.6806C124.973 11.5653 124.858 11.4721 124.727 11.4083C124.596 11.3444 124.451 11.3117 124.306 11.3125C124.157 11.3138 124.01 11.3488 123.876 11.415C123.743 11.4811 123.626 11.5767 123.535 11.6944L119.229 17.3611C119.14 17.4786 119.024 17.5737 118.891 17.6388C118.759 17.7039 118.613 17.7372 118.465 17.7361C118.318 17.7356 118.172 17.7016 118.04 17.6366C117.908 17.5717 117.792 17.4774 117.701 17.3611ZM130.264 35.8819H106.653V28.3958H130.264V35.8819Z"/></svg></button>
+              <button class="co" type="button" data-visit="td" aria-label="TD Bank"><svg class="co-logo" viewBox="0 0 400 357.73" aria-hidden="true"><g transform="matrix(1.25,0,0,-1.25,-1429.2113,402.72843)"><g transform="matrix(5.2996804,0,0,5.2996804,-4916.1212,-154.78849)"><path class="lg" style="--c:#54b948" d="m 1143.369,36 60.381,0 0,54 -60.381,0 0,-54 z"/><path class="lk" transform="translate(1183.0096,47.6816)" d="m 0,0 -14.064,0 0,25.336 7.064,0 0,-20.848 6.794,0 c 4.69,0 6.66,3.249 6.66,11.616 0,8.417 -2.238,10.863 -6.999,10.863 l -15.495,0 0,-26.967 -6.995,0 0,26.967 -10.265,0 0,4.498 34.934,0 c 8.426,0 12.429,-4.36 12.429,-15.294 C 14.063,1.766 8.086,0 0,0"/></g></g></svg></button>
+              <button class="co" type="button" data-visit="scotiabank" aria-label="Scotiabank"><svg class="co-logo" viewBox="5 9 218.5 40.5" aria-hidden="true"><g class="lg" style="--c:#ee3224"><path d="M95.221,35.805c2.159,0,3.428-1.893,3.428-4.146c0-2.284-1.208-4.175-3.428-4.175 c-2.314,0-3.424,1.891-3.424,4.175C91.797,33.912,93.07,35.805,95.221,35.805 M95.221,39.624c-5.169,0-8.871-3.105-8.871-7.965 c0-4.8,3.835-7.995,8.871-7.995c5.037,0,8.874,3.175,8.874,7.995C104.095,36.519,100.362,39.624,95.221,39.624z"/><path d="M158.874,31.663c0-2.04-1.163-3.854-3.191-3.854c-1.784,0-3.222,1.525-3.222,3.854 c0,2.26,1.177,3.868,3.222,3.868C157.527,35.531,158.874,33.998,158.874,31.663 M147.242,39.298V17.771h5.301v7.377h0.06 c0.373-0.234,2.087-1.466,4.608-1.466c4.128,0,7.162,3.319,7.162,7.709c0,5.486-3.364,8.248-7.195,8.248 c-2.897,0-4.369-1.349-4.731-1.739h-0.083l-0.077,1.398H147.242z"/><path d="M121.42,16.322c-1.637,0-2.982,1.346-2.982,2.981c0,1.638,1.346,2.983,2.982,2.983 c1.638,0,2.982-1.345,2.982-2.983C124.402,17.668,123.058,16.322,121.42,16.322 M118.759,24.053h5.322v15.28h-5.322V24.053z"/><path d="M187.067,39.311h5.165v-7.886c0-1.849,1.226-3.113,2.791-3.113c1.79,0,2.806,1.164,2.806,3.113v7.886h5.167 v-9.192c0-3.459-2.228-6.421-6.314-6.421c-2.731,0-4.15,1.483-4.799,2.067h-0.109l-0.052-1.691h-4.654V39.311"/><polyline points="206.26,39.313 211.555,39.313 211.555,32.244 211.611,32.244 216.316,39.313 222.21,39.313 216.532,31.221 222.064,24.065 216.178,24.065 211.611,30.359 211.555,30.359 211.555,17.789 206.26,17.789 206.26,39.313"/><path d="M84.998,24.278c-0.399-0.11-1.856-0.611-3.789-0.611c-4.785,0-8.371,2.995-8.371,7.981 c0,4.533,3.221,7.979,8.157,7.979c2.102,0,3.65-0.561,4.003-0.665l-0.259-4.452c-0.41,0.186-1.468,0.79-2.689,0.79 c-2.143,0-3.708-1.517-3.708-3.652c0-2.241,1.675-3.686,3.77-3.686c1.181,0,2.234,0.549,2.628,0.744L84.998,24.278"/><path d="M132.081,31.523c0,2.524,1.41,4.102,3.234,4.102c1.653,0,3.264-1.548,3.264-3.895 c0-2.365-1.428-3.984-3.264-3.984C133.416,27.747,132.081,29.442,132.081,31.523 M143.815,24.044v15.266h-5.157l-0.077-1.539 h-0.112c-0.572,0.516-1.763,1.876-5.09,1.876c-3.688,0-6.919-3.206-6.919-7.984c0-4.432,2.865-7.973,7.26-7.973 c2.989,0,4.21,1.317,4.667,1.735h0.138l0.052-1.381H143.815z"/><path d="M171.896,31.514c0,2.525,1.409,4.104,3.234,4.104c1.652,0,3.264-1.549,3.264-3.896 c0-2.365-1.429-3.983-3.264-3.983C173.229,27.739,171.896,29.434,171.896,31.514 M183.631,24.037v15.267h-5.159l-0.077-1.541h-0.11 c-0.572,0.516-1.765,1.879-5.09,1.879c-3.689,0-6.92-3.208-6.92-7.985c0-4.435,2.865-7.975,7.26-7.975 c2.99,0,4.209,1.318,4.668,1.736h0.137l0.052-1.381H183.631z"/><path d="M55.793,38.745c1.484,0.449,3.741,0.861,6.134,0.861c4.532,0,9.053-1.605,9.053-6.58 c0-6.83-9.415-5.884-9.415-8.606c0-1.392,1.447-1.693,2.865-1.693c1.968,0,4.458,0.945,5.011,1.169l0.427-4.704 c-1.374-0.467-3.458-0.734-5.418-0.734c-4.475,0-8.888,1.749-8.888,6.18c0,6.709,9.389,5.311,9.389,8.83 c0,1.355-1.35,1.869-3.076,1.869c-2.37,0-4.599-1.186-5.563-1.614L55.793,38.745"/><path d="M116.184,35.149c-0.262,0.072-0.978,0.256-1.47,0.256c-1.076,0-2.252-0.504-2.252-2.368v-5.161h3.337 v-3.837h-3.337v-4.917h-5.312v4.917h-2.322v3.837h2.322v6.038c0,3.322,1.542,5.702,5.471,5.702c1.141,0,2.188-0.152,2.907-0.289 L116.184,35.149"/><path d="M37.048,29.075c0.134,6.593-5.825,11.571-10.805,11.571h-12.31L6.21,48.34h19.899 c6.353,0,12.447-5.715,12.447-12.538c0-2.004-0.242-4.614-1.507-6.593V29.075 M34.936,33.932c0.768-1.372,1.145-2.88,1.238-4.347 h-5.585c0,1.36-0.227,2.84-0.738,4.347H34.936z M29.487,34.794c-0.634,1.613-2.14,3.711-3.605,4.856c2.837,0,6.08-1.238,8.45-4.856 H29.487z M28.853,33.932c0.499-1.372,0.727-2.88,0.862-4.347h-8.45c0.135,1.467,0.363,2.975,0.861,4.347H28.853z M21.159,33.932 c-0.498-1.507-0.768-2.986-0.768-4.347h-5.583c0.134,1.467,0.498,2.975,1.236,4.347H21.159z M25.504,38.776 c1.103-0.997,2.341-2.61,2.973-3.982h-5.974C23.137,36.166,24.374,37.779,25.504,38.776z M16.543,34.794 c2.475,3.618,5.717,4.856,8.598,4.856c-1.509-1.146-3.108-3.243-3.621-4.856H16.543z M29.851,24.365 c0.511,1.332,0.738,2.839,0.738,4.345h5.585c-0.093-1.506-0.471-3.013-1.238-4.345H29.851z M34.332,23.355 c-2.37-3.471-5.612-4.843-8.45-4.843c1.465,1.104,2.971,3.203,3.605,4.843H34.332z M22.126,24.365 c-0.498,1.332-0.726,2.839-0.861,4.345h8.45c-0.135-1.506-0.364-3.013-0.862-4.345H22.126z M16.045,24.365 c-0.738,1.332-1.103,2.839-1.236,4.345h5.583c0-1.506,0.27-3.013,0.768-4.345H16.045z M25.504,19.48 c-1.13,0.997-2.367,2.503-3,3.875h5.974C27.845,21.983,26.607,20.477,25.504,19.48z M21.521,23.355 c0.513-1.641,2.112-3.74,3.621-4.843c-2.881,0-6.124,1.372-8.598,4.843H21.521z M13.933,28.939 c-1.237-1.964-1.508-4.574-1.508-6.579c0-6.823,6.096-12.58,12.445-12.58h19.902l-7.724,7.789H24.737 C19.787,17.569,13.797,22.589,13.933,28.939z"/></g></svg></button>
+              <button class="co" type="button" data-visit="parsons" aria-label="Parsons"><svg class="co-logo" viewBox="0 0 1464 293" aria-hidden="true"><defs><radialGradient id="parsons-p" cx="0" cy="0" r="190" gradientUnits="userSpaceOnUse"><stop class="ls" offset="0" style="--c:#2f52c6"/><stop class="ls" offset="1" style="--c:#61ace3"/></radialGradient></defs><path class="lg" style="--c:#7cbe44" d="M0.0,235.5C0.0,190.0 0.3,178.1 1.3,178.5C1.9,178.7 19.1,182.3 39.5,186.5C59.9,190.7 77.5,194.5 78.8,195.0C81.0,196.0 81.0,196.2 80.8,211.7L80.5,227.5L41.2,260.2C19.6,278.3 1.4,293.0 0.9,293.0C0.4,293.0 0.0,270.3 0.0,235.5Z"/><path class="lg" style="--c:#43743e" d="M39.7,188.7C18.4,184.2 0.9,180.0 1.0,179.5C1.0,178.9 15.3,178.5 40.8,178.5L80.5,178.5L80.5,187.4C80.5,192.5 80.1,196.4 79.5,196.6C79.0,196.7 61.0,193.2 39.7,188.7Z"/><path class="lg-grad" d="M2.0,177.7C2.8,176.9 20.7,162.0 41.7,144.6L79.8,113.0L115.2,113.0C147.7,113.0 150.8,112.8 154.7,111.1C161.4,108.0 162.5,104.9 162.5,89.5C162.5,74.8 161.4,71.4 155.7,68.3C152.9,66.7 148.4,66.4 115.8,66.0L79.0,65.5L39.9,33.0L0.7,0.5L89.6,0.2C148.0,0.0 180.9,0.3 185.4,1.0C215.9,5.7 235.3,23.5 243.7,54.7C246.2,64.0 246.4,65.8 246.4,88.5C246.5,114.3 245.7,120.3 240.7,134.2C234.8,150.5 223.0,164.1 208.9,170.8C192.0,178.9 199.9,178.4 94.5,178.7C13.8,179.0 0.7,178.9 2.0,177.7Z"/><path class="lg" style="--c:#161f34;--cd:#ffffff" d="M360.2,122.2L360.5,65.5L415.5,65.5C470.3,65.5 470.5,65.5 476.1,67.8C491.9,74.1 499.1,89.6 497.7,114.0C497.4,120.2 496.4,125.5 495.0,129.2C492.2,136.8 484.7,145.0 477.8,148.1C472.6,150.4 471.7,150.4 436.8,150.8L401.0,151.2L401.0,165.1L401.0,179.0L380.5,179.0L360.0,179.0L360.2,122.2ZM482.0,178.4C482.0,178.1 496.0,152.4 513.1,121.4L544.3,65.0L567.2,65.2L590.2,65.5L621.1,121.5C638.1,152.3 652.0,177.8 652.0,178.3C652.0,178.7 642.2,178.9 630.3,178.8L608.6,178.5L603.5,169.5L598.5,160.5L566.2,160.2L534.0,160.0L529.3,169.5L524.5,179.0L503.3,179.0C491.6,179.0 482.0,178.7 482.0,178.4ZM658.0,122.0L658.0,64.9L713.2,65.2C768.3,65.5 768.5,65.5 774.2,67.8C778.2,69.4 781.4,71.7 784.9,75.6C792.0,83.4 793.3,88.2 792.8,106.3C792.5,119.6 792.3,120.8 789.8,125.1C788.3,127.6 785.6,130.4 783.6,131.5L780.1,133.4L784.0,136.2C786.1,137.8 788.9,141.2 790.2,143.8C792.2,148.0 792.5,150.2 792.8,163.8L793.1,179.0L773.6,179.0L754.0,179.0L754.0,166.1C754.0,155.7 753.7,152.8 752.4,151.6C751.1,150.2 747.0,150.0 723.4,150.0L696.0,150.0L696.0,164.5L696.0,179.0L677.0,179.0L658.0,179.0L658.0,122.0ZM828.2,177.4C821.1,175.5 817.7,173.7 814.5,169.8C810.6,165.2 809.0,160.9 809.0,155.0L809.0,150.0L855.4,150.0C907.3,150.0 905.0,150.3 905.0,143.1C905.0,136.4 905.6,136.6 866.1,135.9C845.7,135.6 829.2,134.9 827.5,134.3C812.6,129.2 808.0,121.8 808.0,103.1C808.0,84.8 812.2,76.2 824.0,70.3C833.3,65.6 843.3,64.7 880.7,65.2C916.9,65.7 919.8,66.2 928.6,74.3C934.0,79.2 936.4,83.8 937.4,91.2L937.9,95.0L893.4,95.0C850.3,95.0 848.9,95.1 847.0,97.0C844.8,99.2 844.3,103.9 846.2,105.8C847.1,106.7 854.9,107.0 875.0,107.0C917.2,107.0 925.7,108.5 933.1,116.7C938.7,122.9 940.4,129.3 940.4,143.5C940.3,164.6 934.5,173.0 917.4,177.4C908.8,179.6 836.4,179.6 828.2,177.4ZM977.5,177.6C965.2,174.6 956.8,168.5 952.9,159.7C950.6,154.7 950.5,153.4 950.2,127.0C949.9,104.4 950.2,98.2 951.5,92.5C954.3,80.1 960.8,72.2 971.6,67.9C977.4,65.6 978.1,65.6 1021.6,65.2C1048.2,65.0 1068.6,65.3 1073.1,65.9C1087.6,67.9 1096.8,75.4 1101.1,89.0C1102.9,94.4 1103.3,98.9 1103.7,116.1C1104.7,155.3 1101.4,166.6 1087.0,174.0C1078.0,178.6 1073.2,179.0 1026.5,178.9C995.2,178.9 981.1,178.5 977.5,177.6ZM1119.0,122.0L1119.0,65.0L1146.8,65.0L1174.6,65.0L1204.1,101.7L1233.5,138.5L1233.8,101.8L1234.0,65.0L1253.0,65.0L1272.0,65.0L1272.0,122.0L1272.0,179.0L1244.2,178.9L1216.5,178.9L1187.8,142.8L1159.0,106.7L1159.0,142.9L1159.0,179.0L1139.0,179.0L1119.0,179.0L1119.0,122.0ZM1307.1,177.9C1294.2,175.3 1286.0,166.0 1286.0,153.9L1286.0,150.0L1332.1,150.0C1361.9,150.0 1378.8,149.6 1380.1,149.0C1381.6,148.2 1382.0,146.9 1382.0,143.0C1382.0,140.2 1381.5,137.8 1380.8,137.3C1380.1,136.9 1363.3,136.3 1343.5,136.0C1309.4,135.5 1307.2,135.3 1302.0,133.2C1295.6,130.7 1289.8,125.3 1287.4,119.5C1283.8,110.8 1284.6,90.6 1289.0,82.0C1292.1,75.9 1299.0,70.4 1306.7,67.9C1313.0,65.9 1315.9,65.7 1345.0,65.2C1390.3,64.6 1399.9,66.3 1408.5,76.3C1412.0,80.3 1415.0,88.0 1415.0,92.7L1415.0,95.0L1371.2,95.0C1321.3,95.0 1322.6,94.8 1323.2,102.3L1323.5,106.5L1358.5,107.1C1387.5,107.7 1394.4,108.1 1399.0,109.5C1408.7,112.5 1413.8,118.0 1416.6,128.3C1418.5,135.4 1418.4,152.3 1416.4,158.9C1414.3,166.0 1407.5,172.9 1399.5,176.1C1393.6,178.5 1393.1,178.5 1352.5,178.7C1330.0,178.8 1309.5,178.4 1307.1,177.9ZM1056.6,146.5C1062.4,144.1 1063.2,140.7 1062.8,120.4L1062.5,103.0L1059.7,100.3L1057.0,97.5L1028.3,97.2C1007.9,97.0 998.8,97.3 996.8,98.1C991.6,100.2 991.0,103.0 991.0,123.2C991.0,143.6 991.4,145.2 997.3,146.9C999.1,147.4 1012.3,147.9 1026.8,147.9C1047.8,148.0 1053.8,147.7 1056.6,146.5ZM577.9,123.2C568.0,104.5 566.5,102.0 565.8,102.0C565.5,102.0 561.2,109.1 556.4,117.8C551.7,126.4 547.5,133.8 547.3,134.2C547.1,134.7 555.3,135.0 565.5,135.0L584.1,135.0L577.9,123.2ZM454.3,118.7C456.9,117.0 457.0,116.6 457.0,108.5C457.0,96.4 458.5,97.0 426.8,97.0L401.0,97.0L401.0,109.1L401.0,121.1L426.3,120.8C448.5,120.5 451.9,120.3 454.3,118.7ZM753.9,118.6C755.7,117.0 756.0,115.5 756.0,109.1C756.0,96.2 758.0,97.0 724.4,97.0L696.0,97.0L696.0,109.0L696.0,121.1L723.9,120.8C749.7,120.5 752.0,120.4 753.9,118.6ZM1443.6,97.0C1434.6,94.2 1430.4,83.0 1435.0,73.9C1442.2,60.0 1463.2,65.6 1463.2,81.4C1463.2,92.4 1453.5,100.1 1443.6,97.0ZM1452.4,93.6C1457.6,91.4 1460.0,87.6 1460.0,81.4C1460.0,76.8 1459.6,75.7 1456.6,72.6C1453.8,69.6 1452.6,69.0 1449.1,69.0C1443.5,69.0 1439.6,71.2 1437.6,75.4C1434.3,82.4 1436.8,90.7 1443.3,93.5C1447.4,95.3 1448.3,95.3 1452.4,93.6ZM1442.0,81.5L1442.0,72.0L1446.3,72.0C1448.6,72.0 1451.6,72.7 1452.8,73.6C1455.1,75.2 1455.8,79.4 1454.0,80.5C1453.3,80.9 1453.3,81.7 1454.0,83.0C1454.5,84.0 1455.0,86.3 1455.0,88.0C1455.0,92.5 1451.6,91.8 1451.2,87.2C1450.9,84.4 1450.5,84.0 1447.9,84.0C1445.2,84.0 1445.0,84.3 1445.0,87.5C1445.0,89.9 1444.5,91.0 1443.5,91.0C1442.3,91.0 1442.0,89.3 1442.0,81.5ZM1450.7,78.4C1451.4,76.6 1449.5,75.0 1446.8,75.0C1445.5,75.0 1445.0,75.8 1445.0,77.5C1445.0,79.5 1445.5,80.0 1447.5,80.0C1448.9,80.0 1450.3,79.3 1450.7,78.4Z"/></svg></button>
+            </div>
+            <button class="co-none" type="button" data-visit="none">Nope, just looking around<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></button>
+            <p class="visit-status" role="status"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Currently working on. Edit the role details here as things change. -->
+      <section id="now" aria-labelledby="now-title">
+        <header class="cs-head">
+          <p class="cs-kicker">More about me</p>
+          <h1 class="cs-title" id="now-title">What I&#39;m currently working on</h1>
+        </header>
+        <div class="cs-grid now-grid">
+          <dl class="facts now-facts" data-reveal="rise">
+            <div class="fact"><dt>Studio</dt><dd>cnpt (Concept Canada)</dd></div>
+            <div class="fact"><dt>Role</dt><dd>Co-Founder, Product Management &amp; Research</dd></div>
+            <div class="fact"><dt>Based in</dt><dd>Toronto</dd></div>
+            <div class="fact"><dt>Since</dt><dd>September 2026</dd></div>
+          </dl>
+          <!-- The cursor bubble lives at the end of <body> so that no transformed parent can throw off its position -->
+          <a class="now-card" href="https://cnpt.ca/" target="_blank" rel="noopener" aria-label="Visit cnpt.ca (opens in a new tab)" data-reveal="rise" data-cursor-bubble>
+            <span class="now-box">
+              <span class="now-lockup"><svg class="now-logo" viewBox="0 0 30.3 27.17" aria-hidden="true"><g fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" transform="translate(-42 -21.415)"><path d="M46.4892 32.1008C45.2987 32.1008 44.1566 31.6274 43.3149 30.7853C42.4731 29.9431 42 28.8005 42 27.6094V25.9063C42 24.7152 42.4731 23.5726 43.3149 22.7305C44.1566 21.8883 45.2987 21.4149 46.4892 21.4149H54.2529C54.7247 21.4149 55.1777 21.6027 55.5112 21.9364C55.8448 22.2701 56.0324 22.7233 56.0324 23.1953V23.1967C56.0324 24.1798 55.2356 24.977 54.2529 24.977H48.4568C47.4742 24.977 46.6773 25.7743 46.6773 26.7574V26.7588C46.6773 27.7419 47.4742 28.5391 48.4568 28.5391H54.2529C55.2356 28.5391 56.0324 29.3363 56.0324 30.3195V30.3209C56.0324 30.7929 55.8448 31.2461 55.5112 31.5798C55.1777 31.9135 54.7247 32.1012 54.2529 32.1012H46.4892V32.1008Z"/><path d="M67.6128 24.977H68.7302C69.6743 24.977 70.5797 25.352 71.2473 26.0203C71.9149 26.6882 72.2902 27.5941 72.2902 28.5386V29.7616C72.2902 31.0533 71.2433 32.1007 69.9522 32.1007H69.9508C68.6597 32.1007 67.6128 31.0533 67.6128 29.7616V24.977ZM60.5957 32.1007C59.9757 32.1007 59.3809 31.8542 58.9423 31.4158C58.5037 30.977 58.2577 30.3823 58.2577 29.7616V25.9063C58.2577 24.7152 58.7309 23.5726 59.5726 22.7304C60.4143 21.8883 61.5564 21.4149 62.747 21.4149H64.0529C64.997 21.4149 65.9024 21.7899 66.57 22.4583C67.2375 23.1261 67.6128 24.032 67.6128 24.9765V24.977H66.4954C65.5514 24.977 64.6459 25.352 63.9783 26.0203C63.3108 26.6882 62.9355 27.5941 62.9355 28.5386V29.7616C62.9355 31.0533 61.8886 32.1007 60.5975 32.1007H60.5957Z"/><path d="M62.7469 45.0228C61.5564 45.0228 60.4143 44.5494 59.5726 43.7073C58.7309 42.8652 58.2577 41.7225 58.2577 40.5314V37.3588C58.2577 35.6898 59.6098 34.337 61.2781 34.337H61.2794C61.7185 34.337 62.1396 34.5117 62.4502 34.8221C62.7609 35.1329 62.935 35.5542 62.935 35.9934V36.1187C62.935 37.1019 63.7319 37.8991 64.7146 37.8991H65.8328C66.8155 37.8991 67.6124 38.6963 67.6124 39.6795V39.6808C67.6124 40.6639 66.8155 41.4612 65.8328 41.4612H65.273C63.9819 41.4612 62.935 42.5086 62.935 43.8003V45.0233H62.7469V45.0228ZM62.935 45.0228H70.5106C71.4933 45.0228 72.2901 45.82 72.2901 46.8032V46.8045C72.2901 47.7877 71.4933 48.5849 70.5106 48.5849H66.495C65.5509 48.5849 64.6454 48.2099 63.9779 47.5416C63.3103 46.8737 62.935 45.9678 62.935 45.0233V45.0228Z"/><path d="M45.0203 48.5849C43.3521 48.5849 42 47.2321 42 45.5631V42.3904C42 41.1993 42.4731 40.0567 43.3149 39.2146C44.1566 38.3725 45.2986 37.8991 46.4892 37.8991H52.4724C54.4387 37.8991 56.0324 39.4935 56.0324 41.4607V41.4612C56.0324 42.4057 55.6575 43.3116 54.9895 43.9795C54.322 44.6473 53.4165 45.0228 52.4724 45.0228H48.4568C47.4741 45.0228 46.6773 45.82 46.6773 46.8032V46.9285C46.6773 47.3677 46.5027 47.789 46.1924 48.0998C45.8818 48.4106 45.4607 48.5849 45.0217 48.5849H45.0203Z"/></g></svg><span class="now-name">Concept Canada<br>2027</span></span>
+              <svg class="now-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              <span class="now-hint" aria-hidden="true">Visit cnpt.ca</span>
+            </span>
+          </a>
+        </div>
+      </section>
+
+      <section class="cs-sec" id="philosophy" aria-labelledby="philosophy-title">
+        <div class="cs-grid">
+          <h2 class="cs-sec-title" id="philosophy-title" data-reveal="rise"><mark class="hl"><span>My Design Philosophy</span></mark></h2>
+          <div class="philosophy">
+            <p><mark class="hl"><span>All design is fundamentally about solving problems</span></mark>. Before anything takes shape, I, as the designer, need to be as familiar with the core problem as the people affected by it. <mark class="hl"><span>A solution is only as strong as the questions that lead to it</span></mark>, so I never let data, anecdotes, or assumptions tell the full story alone.
+              <strong>I think in systems.</strong> Every product is comprised of moving parts before, during, and after someone interacts with it. To create a truly watertight design solution is to create a product that continues moving with the user even after handoff.</p>
+            <p><mark class="hl"><span>I believe that function follows form</span></mark>. In a landscape where everything can be shared across platforms at breakneck speeds, perception of one universal product can often shape individual realities. As such, I stay critical, work fast, and ensure that <strong>reality backs imagination</strong> and not the other way around.
+              Whether the result is something to be held or tapped, the philosophy stays the same. <mark class="hl"><span>A product must solve a problem, and with ever more importance, it must look like it solves that problem first.</span></mark></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Personal interests. The front item of the wheel shows the photo with the matching data-interest-photo. Items without
+           a data-interest have no photo, so the last one stays. data-slot is the item's place in the wheel, relative to the front
+           item: 0 is the front one, and project.js keeps it updated. To start on a different item, change the slots here. -->
+      <section class="cs-sec" id="interests" aria-labelledby="interests-title">
+        <div class="interests">
+          <h2 class="cs-sec-title interests-title" id="interests-title" data-reveal="rise">Personal interests</h2>
+          <div class="interest-stage">
+            <figure class="fig interest-photo" data-interest-photo="music">
+              <button class="fig-open" type="button" data-full="assets/img/about/music-1440.webp" data-reveal="wipe" style="--r: 1.333">
+                <span class="sr">Enlarge: </span>
+                <img src="assets/img/about/music-720.webp"
+                     srcset="assets/img/about/music-720.webp 720w, assets/img/about/music-1440.webp 1440w"
+                     sizes="(max-width: 720px) calc(100vw - 32px), 560px"
+                     width="2880" height="2160" loading="lazy" decoding="async"
+                     alt="A grand piano with a metronome and a book of waltzes open on the music stand">
+                <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+              </button>
+              <figcaption class="sr">Music</figcaption>
+            </figure>
+            <figure class="fig interest-photo is-active" data-interest-photo="hardware">
+              <button class="fig-open" type="button" data-full="assets/img/about/hardware-1440.webp" data-reveal="wipe" style="--r: 1.333">
+                <span class="sr">Enlarge: </span>
+                <img src="assets/img/about/hardware-720.webp"
+                     srcset="assets/img/about/hardware-720.webp 720w, assets/img/about/hardware-1440.webp 1440w"
+                     sizes="(max-width: 720px) calc(100vw - 32px), 560px"
+                     width="4032" height="3024" loading="lazy" decoding="async"
+                     alt="An old desktop computer taken apart, its case, drives, cables and motherboard laid out on a tiled floor">
+                <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+              </button>
+              <figcaption class="sr">Computer Hardware</figcaption>
+            </figure>
+            <figure class="fig interest-photo interest-photo-tall" data-interest-photo="painting">
+              <button class="fig-open" type="button" data-full="assets/img/about/painting-1440.webp" data-reveal="wipe" style="--r: 1.333">
+                <span class="sr">Enlarge: </span>
+                <img src="assets/img/about/painting-720.webp"
+                     srcset="assets/img/about/painting-720.webp 720w, assets/img/about/painting-1440.webp 1440w"
+                     sizes="(max-width: 720px) 75vw, 320px"
+                     width="3024" height="4032" loading="lazy" decoding="async"
+                     alt="My acrylic painting of a rose, split by geometric shapes into red and teal">
+                <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+              </button>
+              <figcaption class="sr">Acrylic Painting</figcaption>
+            </figure>
+            <figure class="fig interest-photo" data-interest-photo="philosophy">
+              <button class="fig-open" type="button" data-full="assets/img/about/bookshelf-1440.webp" data-reveal="wipe" style="--r: 1.333">
+                <span class="sr">Enlarge: </span>
+                <img src="assets/img/about/bookshelf-720.webp"
+                     srcset="assets/img/about/bookshelf-720.webp 720w, assets/img/about/bookshelf-1440.webp 1440w"
+                     sizes="(max-width: 720px) calc(100vw - 32px), 560px"
+                     width="4032" height="3024" loading="lazy" decoding="async"
+                     alt="A bookshelf of philosophy and critical theory, from Kierkegaard and Nietzsche to Adorno">
+                <span class="fig-expand" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/></svg></span>
+              </button>
+              <figcaption class="sr">Philosophy</figcaption>
+            </figure>
+          </div>
+          <!-- Leads to the Additional Works & Practice page -->
+          <a class="works-btn" href="works.html" data-reveal="rise">Additional Works &amp; Practice<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+        <div class="interest-wheel" data-reveal="rise">
+          <ul class="interest-list" aria-label="My interests. Use the up and down arrow keys to move through them.">
+            <li class="interest" data-slot="-1" data-interest="music"><button class="interest-card" type="button"><span class="interest-name">Music</span><span class="interest-desc">I listen to everything from vocaloid to romantic era classical to rage, and I play the piano.</span></button></li>
+            <li class="interest" data-slot="0" data-interest="hardware"><button class="interest-card" type="button" aria-current="true"><span class="interest-name">Computer Hardware</span><span class="interest-desc">I enjoy talking about PC building and tinkering with computer hardware.</span></button></li>
+            <li class="interest" data-slot="1"><button class="interest-card" type="button"><span class="interest-name">Storytelling &amp; Worldbuilding</span><span class="interest-desc">I apply my workplace systems thinking into story writing too.</span></button></li>
+            <li class="interest" data-slot="2" data-interest="painting"><button class="interest-card" type="button"><span class="interest-name">Acrylic Painting</span><span class="interest-desc">I enjoy how fast the paint dries; it&#39;s a fun challenge to work against the clock.</span></button></li>
+            <li class="interest" data-slot="2" data-interest="philosophy"><button class="interest-card" type="button"><span class="interest-name">Philosophy</span><span class="interest-desc">I enjoy learning about literature and about the ideas that form modern thinking.</span></button></li>
+          </ul>
+        </div>
+        </div>
+      </section>
+
+      <section class="about-cta" aria-labelledby="cta-title">
+        <h2 class="about-cta-title" id="cta-title">Interested in working together?</h2>
+        <a class="about-cta-btn" href="index.html#contact">Get in contact<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-in">
+        <span>© 2026 Kenny Huang. All Rights Reserved.</span>
+        <img class="logo" src="global_images/khlogoblk.png" width="20" height="20" alt="">
+      </div>
+    </div>
+  </footer>
+
+  <!-- Stands in for the cursor over the cnpt card -->
+  <div class="cursor-bubble" aria-hidden="true">Visit cnpt.ca</div>
+
+  <!-- Full-size image viewer -->
+  <dialog class="lb" aria-label="Image viewer">
+    <div class="lb-top">
+      <span class="lb-count"></span>
+      <button class="lb-btn" type="button" data-lb-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    </div>
+    <div class="lb-stage"><img alt=""></div>
+    <div class="lb-bottom">
+      <button class="lb-btn" type="button" data-lb-prev aria-label="Previous image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+      <p class="lb-cap"></p>
+      <button class="lb-btn" type="button" data-lb-next aria-label="Next image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
